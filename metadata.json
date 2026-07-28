@@ -1,0 +1,6 @@
+{
+  "name": "초등 인문학 독서 기록장",
+  "description": "초등학교 5학년을 위한 인문학 도서 추천 및 독서 감상 기록 웹앱 (구글 시트 & Apps Script 연동 기능 포함)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
